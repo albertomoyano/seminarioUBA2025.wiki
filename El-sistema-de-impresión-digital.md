@@ -64,6 +64,6 @@ La humedad del ambiente y del papel juega un papel crítico en la calidad de la 
 | Electricidad estática    | Baja humedad en el ambiente         | Aumentar la humedad relativa |
 | Variaciones de color     | Cambios en la absorción de tóner    | Usar papeles con humedad estable |
 
-# Conclusión
+## 6. Conclusión
 La impresión digital ha evolucionado considerablemente gracias a los avances en la formulación de tóneres y en los sistemas de fusión. La relación entre el tóner, la temperatura de fusión y la humedad es fundamental para obtener impresiones de alta calidad. Comprender estos factores permite optimizar el proceso de impresión y garantizar resultados consistentes en diferentes condiciones ambientales.
 
